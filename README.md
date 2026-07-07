@@ -1,5 +1,5 @@
 # PCB Badge
-It is a Badge out of PCB made in 5 hours to share with other people as a memory  
+It is a simple PCB Badge to share with other people as a memory  
 LEDs will simulate flashing lights of actual plane and buzzing will happen with specific action
 
 # Bill of Materials
